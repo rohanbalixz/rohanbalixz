@@ -1,6 +1,6 @@
 ### Rohan Bali
 
-I study when a model of the Earth can be trusted in places and periods it was not trained on: evaluation confounds that pass for architectural differences, whether explanations of transfer failure are identifiable when covariate overlap is thin, and whether uncertainty tracks real error under distribution shift. Independent researcher; M.S. Data Science, UMass Dartmouth (2026).
+I study when a model of the Earth can be trusted in places and periods it was not trained on: evaluation confounds that pass for architectural differences, whether explanations of transfer failure are identifiable when covariate overlap is thin, and whether uncertainty tracks real error under distribution shift.
 
 [Website](https://rohanbalixz.github.io/rohan-bali-portfolio/) · [CV](https://rohanbalixz.github.io/rohan-bali-portfolio/cv/) · [Google Scholar](https://scholar.google.com/citations?user=CBgU9IIAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0001-9880-3906) · rohanbaliwork@gmail.com
 
